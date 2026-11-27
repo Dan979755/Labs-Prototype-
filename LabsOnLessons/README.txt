@@ -1,0 +1,1 @@
+Точность данной модели упала на 0.23, за счет таких показателей как: Death Rate, Birth rate, Fossil fuels, HIV Prevalance, Rights Strength
